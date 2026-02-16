@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Cafe - CampusHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">C</div>
+                <span class="logo-text">CampusHub</span>
+            </a>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="resources.html">Resources</a>
+                <a href="restaurants.html" class="active">Restaurants</a>
+                <a href="profile.html">Profile</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <div style="margin-bottom: 20px;">
+            <a href="restaurants.html" style="color: #666; text-decoration: none;">← Back to Restaurants</a>
+        </div>
+
+        <div class="detail-page">
+            <!-- Large Image -->
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800&h=400&fit=crop" alt="Campus Cafe" class="detail-image">
+            
+            <div class="detail-content">
+                <!-- Header Section -->
+                <div class="detail-header">
+                    <div class="detail-title">
+                        <h1>Campus Cafe</h1>
+                        <div class="rating" style="margin: 10px 0;">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">4.7 (127 reviews)</span>
+                        </div>
+                        <div class="detail-badges">
+                            <span class="badge">Cafe</span>
+                            <span class="badge" style="color: #16a34a; background: #dcfce7;">$ Affordable</span>
+                            <span class="badge badge-student">🎓 Student Favorite</span>
+                        </div>
+                    </div>
+                    <div class="detail-actions">
+                        <button class="btn-request" onclick="alert('Review form coming soon!')">Write Review</button>
+                        <button class="btn-bookmark" onclick="alert('Bookmarked!')">🔖</button>
+                        <button class="btn-bookmark" onclick="alert('Sharing link copied!')">📤</button>
+                    </div>
+                </div>
+
+                <!-- Description -->
+                <p style="font-size: 16px; color: #666; margin-bottom: 30px;">
+                    Cozy coffee shop with study-friendly atmosphere. Known for specialty lattes and fresh pastries. 
+                    Perfect spot for students looking for a quiet place to study or catch up with friends.
+                </p>
+
+                <!-- Restaurant Info Grid -->
+                <div class="restaurant-info">
+                    <div class="info-item">
+                        <div class="info-icon">📍</div>
+                        <div class="info-content">
+                            <h4>Location</h4>
+                            <p>North Campus, Building A</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">⏰</div>
+                        <div class="info-content">
+                            <h4>Hours</h4>
+                            <p>Mon-Fri: 7AM-8PM<br>Sat-Sun: 8AM-6PM</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">📞</div>
+                        <div class="info-content">
+                            <h4>Contact</h4>
+                            <p>(555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">🌐</div>
+                        <div class="info-content">
+                            <h4>Website</h4>
+                            <p>campuscafe.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Comparative Analysis -->
+                <div class="comparison-box">
+                    <div class="comparison-header">
+                        <h3>📊 Comparative Rating Analysis</h3>
+                        <p style="color: #666; font-size: 14px; margin-top: 5px;">How different user groups rate this restaurant</p>
+                    </div>
+
+                    <div class="comparison-scores">
+                        <div class="score-item">
+                            <h4>🎓 Student Rating</h4>
+                            <div class="score-number student">4.7</div>
+                            <div class="stars">★★★★★</div>
+                            <div class="score-breakdown">Based on 89 reviews</div>
+                        </div>
+                        <div class="score-item">
+                            <h4>👥 Public Rating</h4>
+                            <div class="score-number public">4.3</div>
+                            <div class="stars">★★★★☆</div>
+                            <div class="score-breakdown">Based on 38 reviews</div>
+                        </div>
+                    </div>
+
+                    <div style="text-align: center; padding: 15px; background: #eff6ff; border-radius: 8px; margin-bottom: 20px;">
+                        <p style="font-size: 14px; color: #1e40af;">
+                            <strong>💡 Insight:</strong> Students rate this 0.4★ higher than the general public. 
+                            Especially praised for: WiFi quality and affordable prices.
+                        </p>
+                    </div>
+
+                    <h4 style="margin-bottom: 15px;">Rating Breakdown by Criteria</h4>
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>Criteria</th>
+                                <th style="text-align: center;">🎓 Student</th>
+                                <th style="text-align: center;">👥 Public</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Food Quality</td>
+                                <td style="text-align: center;" class="student-score">4.8★</td>
+                                <td style="text-align: center;" class="public-score">4.2★</td>
+                            </tr>
+                            <tr>
+                                <td>Hygiene Standard</td>
+                                <td style="text-align: center;" class="student-score">4.6★</td>
+                                <td style="text-align: center;" class="public-score">4.5★</td>
+                            </tr>
+                            <tr>
+                                <td>Service Efficiency</td>
+                                <td style="text-align: center;" class="student-score">4.7★</td>
+                                <td style="text-align: center;" class="public-score">4.1★</td>
+                            </tr>
+                            <tr>
+                                <td>Price Suitability</td>
+                                <td style="text-align: center;" class="student-score">4.8★</td>
+                                <td style="text-align: center;" class="public-score">4.0★</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Amenities -->
+                <div class="detail-section">
+                    <h3>✨ Amenities</h3>
+                    <div class="amenities-list">
+                        <span class="amenity">✓ Free WiFi</span>
+                        <span class="amenity">✓ Outdoor Seating</span>
+                        <span class="amenity">✓ Takeout</span>
+                        <span class="amenity">✓ Vegetarian Options</span>
+                        <span class="amenity">✓ Credit Cards</span>
+                        <span class="amenity">✓ Student Discount</span>
+                    </div>
+                </div>
+
+                <!-- Reviews Section -->
+                <div class="reviews-section">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                        <h3>⭐ Recent Reviews</h3>
+                        <div style="display: flex; gap: 10px;">
+                            <button class="filter-btn active">All</button>
+                            <button class="filter-btn">🎓 Students</button>
+                            <button class="filter-btn">👥 Public</button>
+                        </div>
+                    </div>
+
+                    <!-- Review 1 -->
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-info">
+                                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Alex" alt="Reviewer" class="reviewer-avatar">
+                                <div>
+                                    <div class="reviewer-name">Alex Johnson <span class="badge badge-student" style="margin-left: 10px;">🎓 Student</span></div>
+                                    <div class="review-date">2 weeks ago</div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="stars">★★★★★</div>
+                                <div style="font-size: 12px; color: #999; margin-top: 5px;">
+                                    Food: 5★ | Hygiene: 5★<br>
+                                    Service: 5★ | Price: 5★
+                                </div>
+                            </div>
+                        </div>
+                        <p class="review-text">Perfect study spot! Great coffee and super affordable for students. WiFi is fast and they don't rush you even during busy hours. The baristas remember your order after a few visits. Highly recommend the caramel latte!</p>
+                        <div class="review-helpful">
+                            <button class="helpful-btn">👍 Helpful (23)</button>
+                            <span style="color: #999;">• Was this helpful?</span>
+                        </div>
+                    </div>
+
+                    <!-- Review 2 -->
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-info">
+                                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Mike" alt="Reviewer" class="reviewer-avatar">
+                                <div>
+                                    <div class="reviewer-name">Mike Chen <span class="badge badge-public" style="margin-left: 10px;">👥 Public</span></div>
+                                    <div class="review-date">3 weeks ago</div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="stars">★★★★☆</div>
+                                <div style="font-size: 12px; color: #999; margin-top: 5px;">
+                                    Food: 4★ | Hygiene: 5★<br>
+                                    Service: 4★ | Price: 4★
+                                </div>
+                            </div>
+                        </div>
+                        <p class="review-text">Nice atmosphere but can get crowded during midterms and finals. Coffee is good quality. Parking can be tricky during peak hours. Overall a solid choice for a casual meeting or quick work session.</p>
+                        <div class="review-helpful">
+                            <button class="helpful-btn">👍 Helpful (12)</button>
+                            <span style="color: #999;">• Was this helpful?</span>
+                        </div>
+                    </div>
+
+                    <!-- Review 3 -->
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-info">
+                                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Sarah" alt="Reviewer" class="reviewer-avatar">
+                                <div>
+                                    <div class="reviewer-name">Sarah Miller <span class="badge badge-student" style="margin-left: 10px;">🎓 Student</span></div>
+                                    <div class="review-date">1 month ago</div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="stars">★★★★★</div>
+                                <div style="font-size: 12px; color: #999; margin-top: 5px;">
+                                    Food: 5★ | Hygiene: 5★<br>
+                                    Service: 4★ | Price: 5★
+                                </div>
+                            </div>
+                        </div>
+                        <p class="review-text">My go-to study spot! Love the vibe and the pastries are fresh. Student discount makes it even better. Only downside is it gets pretty full during exam season, so arrive early to get a good seat.</p>
+                        <div class="review-helpful">
+                            <button class="helpful-btn">👍 Helpful (18)</button>
+                            <span style="color: #999;">• Was this helpful?</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Write Review Button -->
+                <div style="text-align: center; margin-top: 30px;">
+                    <button class="btn-request" style="width: auto; padding: 15px 50px;" onclick="writeReview()">
+                        ✍️ Write Your Review
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function writeReview() {
+            alert('📝 Review Form\n\nIn the full version, you would rate:\n\n' +
+                  '⭐ Food Quality (1-5 stars)\n' +
+                  '⭐ Hygiene Standard (1-5 stars)\n' +
+                  '⭐ Service Efficiency (1-5 stars)\n' +
+                  '⭐ Price Suitability (1-5 stars)\n\n' +
+                  'Plus write a detailed comment and upload photos!\n\n' +
+                  'This helps other students make better dining choices.');
+        }
+    </script>
+</body>
+</html>

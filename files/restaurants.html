@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurants - CampusHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">C</div>
+                <span class="logo-text">CampusHub</span>
+            </a>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="resources.html">Resources</a>
+                <a href="restaurants.html" class="active">Restaurants</a>
+                <a href="profile.html">Profile</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <h1 style="font-size: 32px; margin-bottom: 30px;">🍴 Discover Restaurants</h1>
+
+        <!-- Search Bar -->
+        <div style="margin-bottom: 30px;">
+            <input type="text" placeholder="Search restaurants by name, cuisine, or location..." 
+                   style="width: 100%; padding: 15px; border: 2px solid #e0e0e0; border-radius: 8px; font-size: 16px;"
+                   onkeyup="alert('Search functionality coming soon!')">
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="filters">
+            <button class="filter-btn active">All</button>
+            <button class="filter-btn">☕ Cafe</button>
+            <button class="filter-btn">🍕 Fast Food</button>
+            <button class="filter-btn">🍽️ Fine Dining</button>
+            <button class="filter-btn">🍔 Casual Dining</button>
+        </div>
+
+        <!-- View Toggle -->
+        <div class="filters" style="margin-bottom: 20px;">
+            <button class="filter-btn active">Both Views</button>
+            <button class="filter-btn">🎓 Student View</button>
+            <button class="filter-btn">👥 Public View</button>
+        </div>
+
+        <p style="color: #666; margin-bottom: 30px;">Showing 6 restaurants</p>
+
+        <!-- Restaurants Grid -->
+        <div class="cards">
+            <!-- Restaurant 1 -->
+            <div class="card" onclick="window.location.href='restaurant-detail.html'">
+                <div style="position: relative;">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=400&h=200&fit=crop" alt="Campus Cafe" class="card-image">
+                    <div class="card-badges">
+                        <span class="badge" style="background: #d32323; color: white;">Featured</span>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <div class="card-category">Cafe</div>
+                    <h3 class="card-title">Campus Cafe</h3>
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-count">4.7 (127 reviews)</span>
+                    </div>
+                    <div style="margin: 10px 0;">
+                        <span class="badge badge-student">🎓 Student Favorite</span>
+                        <span class="badge" style="color: #16a34a; background: #dcfce7;">$ Affordable</span>
+                    </div>
+                    <p class="card-description">Cozy coffee shop with study-friendly atmosphere. Known for specialty lattes.</p>
+                    <div class="card-tags">
+                        <span class="badge">WiFi</span>
+                        <span class="badge">Outdoor Seating</span>
+                        <span class="badge">Takeout</span>
+                    </div>
+                    <div style="display: flex; gap: 10px; margin-top: 10px; font-size: 14px; color: #666;">
+                        <span>🎓 89 student reviews</span>
+                        <span style="color: #16a34a;">• Open now</span>
+                    </div>
+                    <button style="margin-top: 15px;">View Details</button>
+                </div>
+            </div>
+
+            <!-- Restaurant 2 -->
+            <div class="card" onclick="window.location.href='restaurant-detail.html'">
+                <div style="position: relative;">
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400&h=200&fit=crop" alt="Pizza Paradise" class="card-image">
+                    <div class="card-badges">
+                        <span class="badge" style="background: #d32323; color: white;">Featured</span>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <div class="card-category">Fast Food</div>
+                    <h3 class="card-title">Pizza Paradise</h3>
+                    <div class="rating">
+                        <span class="stars">★★★★☆</span>
+                        <span class="rating-count">4.5 (203 reviews)</span>
+                    </div>
+                    <div style="margin: 10px 0;">
+                        <span class="badge badge-student">🎓 Student Favorite</span>
+                        <span class="badge" style="color: #16a34a; background: #dcfce7;">$ Affordable</span>
+                    </div>
+                    <p class="card-description">Fast casual pizza with customizable options and great deals.</p>
+                    <div class="card-tags">
+                        <span class="badge">Delivery</span>
+                        <span class="badge">Student Discount</span>
+                        <span class="badge">Dine-in</span>
+                    </div>
+                    <div style="display: flex; gap: 10px; margin-top: 10px; font-size: 14px; color: #666;">
+                        <span>🎓 156 student reviews</span>
+                        <span style="color: #16a34a;">• Open now</span>
+                    </div>
+                    <button style="margin-top: 15px;">View Details</button>
+                </div>
+            </div>
+
+            <!-- Restaurant 3 -->
+            <div class="card" onclick="window.location.href='restaurant-detail.html'">
+                <div style="position: relative;">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=400&h=200&fit=crop" alt="Zen Garden" class="card-image">
+                </div>
+                <div class="card-content">
+                    <div class="card-category">Fine Dining</div>
+                    <h3 class="card-title">Zen Garden Restaurant</h3>
+                    <div class="rating">
+                        <span class="stars">★★★★☆</span>
+                        <span class="rating-count">4.2 (89 reviews)</span>
+                    </div>
+                    <div style="margin: 10px 0;">
+                        <span class="badge badge-public">👥 Public Preferred</span>
+                        <span class="badge" style="color: #92400e; background: #fef3c7;">$$$ Expensive</span>
+                    </div>
+                    <p class="card-description">Upscale Asian fusion with elegant ambiance.</p>
+                    <div class="card-tags">
+                        <span class="badge">Reservations</span>
+                        <span class="badge">Bar</span>
+                        <span class="badge">Private Dining</span>
+                    </div>
+                    <div style="display: flex; gap: 10px; margin-top: 10px; font-size: 14px; color: #666;">
+                        <span>👥 66 public reviews</span>
+                        <span style="color: #16a34a;">• Open now</span>
+                    </div>
+                    <button style="margin-top: 15px;">View Details</button>
+                </div>
+            </div>
+
+            <!-- Restaurant 4 -->
+            <div class="card" onclick="window.location.href='restaurant-detail.html'">
+                <div style="position: relative;">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&h=200&fit=crop" alt="Burger Junction" class="card-image">
+                </div>
+                <div class="card-content">
+                    <div class="card-category">Fast Food</div>
+                    <h3 class="card-title">Burger Junction</h3>
+                    <div class="rating">
+                        <span class="stars">★★★★☆</span>
+                        <span class="rating-count">4.4 (167 reviews)</span>
+                    </div>
+                    <div style="margin: 10px 0;">
+                        <span class="badge badge-both">✨ Great for Everyone</span>
+                        <span class="badge" style="color: #16a34a; background: #dcfce7;">$ Affordable</span>
+                    </div>
+                    <p class="card-description">Classic burgers and fries with vegetarian options.</p>
+                    <div class="card-tags">
+                        <span class="badge">Drive-through</span>
+                        <span class="badge">Takeout</span>
+                        <span class="badge">Dine-in</span>
+                    </div>
+                    <div style="display: flex; gap: 10px; margin-top: 10px; font-size: 14px; color: #666;">
+                        <span>🎓 98 student reviews</span>
+                        <span style="color: #16a34a;">• Open now</span>
+                    </div>
+                    <button style="margin-top: 15px;">View Details</button>
+                </div>
+            </div>
+
+            <!-- Restaurant 5 -->
+            <div class="card" onclick="window.location.href='restaurant-detail.html'">
+                <div style="position: relative;">
+                    <img src="https://images.unsplash.com/photo-1505252585461-04db1eb84625?w=400&h=200&fit=crop" alt="Smoothie Station" class="card-image">
+                </div>
+                <div class="card-content">
+                    <div class="card-category">Cafe</div>
+                    <h3 class="card-title">Smoothie Station</h3>
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-count">4.6 (145 reviews)</span>
+                    </div>
+                    <div style="margin: 10px 0;">
+                        <span class="badge badge-both">✨ Great for Everyone</span>
+                        <span class="badge" style="color: #d97706; background: #fef3c7;">$$ Moderate</span>
+                    </div>
+                    <p class="card-description">Healthy smoothies, bowls, and fresh juices.</p>
+                    <div class="card-tags">
+                        <span class="badge">Takeout</span>
+                        <span class="badge">Vegan Options</span>
+                        <span class="badge">Outdoor Seating</span>
+                    </div>
+                    <div style="display: flex; gap: 10px; margin-top: 10px; font-size: 14px; color: #666;">
+                        <span>🎓 102 student reviews</span>
+                        <span style="color: #16a34a;">• Open now</span>
+                    </div>
+                    <button style="margin-top: 15px;">View Details</button>
+                </div>
+            </div>
+
+            <!-- Restaurant 6 -->
+            <div class="card" onclick="window.location.href='restaurant-detail.html'">
+                <div style="position: relative;">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=400&h=200&fit=crop" alt="Pasta House" class="card-image">
+                </div>
+                <div class="card-content">
+                    <div class="card-category">Casual Dining</div>
+                    <h3 class="card-title">The Pasta House</h3>
+                    <div class="rating">
+                        <span class="stars">★★★★☆</span>
+                        <span class="rating-count">4.3 (134 reviews)</span>
+                    </div>
+                    <div style="margin: 10px 0;">
+                        <span class="badge badge-both">✨ Great for Everyone</span>
+                        <span class="badge" style="color: #d97706; background: #fef3c7;">$$ Moderate</span>
+                    </div>
+                    <p class="card-description">Authentic Italian pasta and pizzas made fresh daily.</p>
+                    <div class="card-tags">
+                        <span class="badge">Dine-in</span>
+                        <span class="badge">Wine</span>
+                        <span class="badge">Family-friendly</span>
+                    </div>
+                    <div style="display: flex; gap: 10px; margin-top: 10px; font-size: 14px; color: #666;">
+                        <span>🎓 67 student reviews</span>
+                        <span style="color: #16a34a;">• Open now</span>
+                    </div>
+                    <button style="margin-top: 15px;">View Details</button>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

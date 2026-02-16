@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resources - CampusHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">C</div>
+                <span class="logo-text">CampusHub</span>
+            </a>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="resources.html" class="active">Resources</a>
+                <a href="restaurants.html">Restaurants</a>
+                <a href="profile.html">Profile</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <h1 style="font-size: 32px; margin-bottom: 30px;">📦 Available Resources</h1>
+
+        <!-- Search Bar -->
+        <div style="margin-bottom: 30px;">
+            <input type="text" placeholder="Search resources by title, category, or owner..." 
+                   style="width: 100%; padding: 15px; border: 2px solid #e0e0e0; border-radius: 8px; font-size: 16px;"
+                   onkeyup="alert('Search functionality coming soon!')">
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="filters">
+            <button class="filter-btn active" onclick="filterResources('all')">All Categories</button>
+            <button class="filter-btn" onclick="filterResources('books')">📚 Books</button>
+            <button class="filter-btn" onclick="filterResources('tools')">🔧 Tools</button>
+            <button class="filter-btn" onclick="filterResources('electronics')">💻 Electronics</button>
+            <button class="filter-btn" onclick="filterResources('sports')">⚽ Sports</button>
+        </div>
+
+        <p style="color: #666; margin-bottom: 30px;">Showing 8 available resources</p>
+
+        <!-- Resources Grid -->
+        <div class="cards">
+            <!-- Resource 1 -->
+            <div class="card" onclick="window.location.href='resource-detail.html'">
+                <div style="position: relative;">
+                    <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?w=400&h=200&fit=crop" alt="Textbook" class="card-image">
+                    <div class="card-badges">
+                        <span class="badge badge-available">Available</span>
+                        <span class="badge badge-condition">Like New</span>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <div class="card-category">Books</div>
+                    <h3 class="card-title">Data Structures & Algorithms Textbook</h3>
+                    <p class="card-description">Comprehensive CS textbook with practice problems. Excellent condition.</p>
+                    <div class="card-meta">
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Sarah" alt="Owner">
+                        <span>Sarah Miller</span>
+                        <span class="badge" style="margin-left: auto;">Trust: 92</span>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 5px; margin: 10px 0; color: #666; font-size: 14px;">
+                        <span>⏱️</span>
+                        <span>Up to 14 days</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="badge">textbook</span>
+                        <span class="badge">computer-science</span>
+                        <span class="badge">algorithms</span>
+                    </div>
+                    <button>Request to Borrow</button>
+                </div>
+            </div>
+
+            <!-- Resource 2 -->
+            <div class="card" onclick="window.location.href='resource-detail.html'">
+                <div style="position: relative;">
+                    <img src="https://images.unsplash.com/photo-1572981779307-38b8cabb2407?w=400&h=200&fit=crop" alt="Power Drill" class="card-image">
+                    <div class="card-badges">
+                        <span class="badge badge-borrowed">Borrowed</span>
+                        <span class="badge badge-condition">Good</span>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <div class="card-category">Tools</div>
+                    <h3 class="card-title">Power Drill Set with Case</h3>
+                    <p class="card-description">18V cordless drill with extra batteries. Great for DIY projects.</p>
+                    <div class="card-meta">
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Alex" alt="Owner">
+                        <span>Alex Johnson</span>
+                        <span class="badge" style="margin-left: auto;">Trust: 85</span>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 5px; margin: 10px 0; color: #666; font-size: 14px;">
+                        <span>⏱️</span>
+                        <span>Up to 7 days</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="badge">power-tools</span>
+                        <span class="badge">diy</span>
+                    </div>
+                    <button disabled>Not Available</button>
+                </div>
+            </div>
+
+            <!-- Resource 3 -->
+            <div class="card" onclick="window.location.href='resource-detail.html'">
+                <div style="position: relative;">
+                    <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=400&h=200&fit=crop" alt="Camera" class="card-image">
+                    <div class="card-badges">
+                        <span class="badge badge-available">Available</span>
+                        <span class="badge badge-condition">Like New</span>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <div class="card-category">Electronics</div>
+                    <h3 class="card-title">Canon DSLR Camera Kit</h3>
+                    <p class="card-description">Professional camera with 2 lenses and accessories.</p>
+                    <div class="card-meta">
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Mike" alt="Owner">
+                        <span>Mike Chen</span>
+                        <span class="badge" style="margin-left: auto;">Trust: 78</span>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 5px; margin: 10px 0; color: #666; font-size: 14px;">
+                        <span>⏱️</span>
+                        <span>Up to 10 days</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="badge">photography</span>
+                        <span class="badge">camera</span>
+                    </div>
+                    <button>Request to Borrow</button>
+                </div>
+            </div>
+
+            <!-- Resource 4 -->
+            <div class="card" onclick="window.location.href='resource-detail.html'">
+                <div style="position: relative;">
+                    <img src="https://images.unsplash.com/photo-1611348524140-53c9a25263d6?w=400&h=200&fit=crop" alt="Calculator" class="card-image">
+                    <div class="card-badges">
+                        <span class="badge badge-available">Available</span>
+                        <span class="badge badge-condition">Like New</span>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <div class="card-category">Electronics</div>
+                    <h3 class="card-title">TI-84 Graphing Calculator</h3>
+                    <p class="card-description">Perfect for advanced math courses. Barely used.</p>
+                    <div class="card-meta">
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Sarah" alt="Owner">
+                        <span>Sarah Miller</span>
+                        <span class="badge" style="margin-left: auto;">Trust: 92</span>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 5px; margin: 10px 0; color: #666; font-size: 14px;">
+                        <span>⏱️</span>
+                        <span>Up to 21 days</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="badge">calculator</span>
+                        <span class="badge">math</span>
+                    </div>
+                    <button>Request to Borrow</button>
+                </div>
+            </div>
+
+            <!-- Resource 5 -->
+            <div class="card" onclick="window.location.href='resource-detail.html'">
+                <div style="position: relative;">
+                    <img src="https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?w=400&h=200&fit=crop" alt="Tent" class="card-image">
+                    <div class="card-badges">
+                        <span class="badge badge-available">Available</span>
+                        <span class="badge badge-condition">Good</span>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <div class="card-category">Sports</div>
+                    <h3 class="card-title">4-Person Camping Tent</h3>
+                    <p class="card-description">Waterproof tent with rain fly. Perfect for weekend trips.</p>
+                    <div class="card-meta">
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Alex" alt="Owner">
+                        <span>Alex Johnson</span>
+                        <span class="badge" style="margin-left: auto;">Trust: 85</span>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 5px; margin: 10px 0; color: #666; font-size: 14px;">
+                        <span>⏱️</span>
+                        <span>Up to 5 days</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="badge">camping</span>
+                        <span class="badge">outdoor</span>
+                    </div>
+                    <button>Request to Borrow</button>
+                </div>
+            </div>
+
+            <!-- Resource 6 -->
+            <div class="card" onclick="window.location.href='resource-detail.html'">
+                <div style="position: relative;">
+                    <img src="https://images.unsplash.com/photo-1589998059171-988d887df646?w=400&h=200&fit=crop" alt="Chemistry Book" class="card-image">
+                    <div class="card-badges">
+                        <span class="badge badge-available">Available</span>
+                        <span class="badge badge-condition">Good</span>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <div class="card-category">Books</div>
+                    <h3 class="card-title">Organic Chemistry Study Guide</h3>
+                    <p class="card-description">Complete guide with solutions manual. Really helpful!</p>
+                    <div class="card-meta">
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Mike" alt="Owner">
+                        <span>Mike Chen</span>
+                        <span class="badge" style="margin-left: auto;">Trust: 78</span>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 5px; margin: 10px 0; color: #666; font-size: 14px;">
+                        <span>⏱️</span>
+                        <span>Up to 14 days</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="badge">chemistry</span>
+                        <span class="badge">study-guide</span>
+                    </div>
+                    <button>Request to Borrow</button>
+                </div>
+            </div>
+
+            <!-- Resource 7 -->
+            <div class="card" onclick="window.location.href='resource-detail.html'">
+                <div style="position: relative;">
+                    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=400&h=200&fit=crop" alt="Laptop" class="card-image">
+                    <div class="card-badges">
+                        <span class="badge badge-available">Available</span>
+                        <span class="badge badge-condition">Good</span>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <div class="card-category">Electronics</div>
+                    <h3 class="card-title">MacBook Pro 2020</h3>
+                    <p class="card-description">Perfect for video editing and design work.</p>
+                    <div class="card-meta">
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Emma" alt="Owner">
+                        <span>Emma Wilson</span>
+                        <span class="badge" style="margin-left: auto;">Trust: 95</span>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 5px; margin: 10px 0; color: #666; font-size: 14px;">
+                        <span>⏱️</span>
+                        <span>Up to 3 days</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="badge">laptop</span>
+                        <span class="badge">apple</span>
+                    </div>
+                    <button>Request to Borrow</button>
+                </div>
+            </div>
+
+            <!-- Resource 8 -->
+            <div class="card" onclick="window.location.href='resource-detail.html'">
+                <div style="position: relative;">
+                    <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=400&h=200&fit=crop" alt="Guitar" class="card-image">
+                    <div class="card-badges">
+                        <span class="badge badge-available">Available</span>
+                        <span class="badge badge-condition">Like New</span>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <div class="card-category">Music</div>
+                    <h3 class="card-title">Acoustic Guitar</h3>
+                    <p class="card-description">Yamaha acoustic guitar with case and accessories.</p>
+                    <div class="card-meta">
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=John" alt="Owner">
+                        <span>John Davis</span>
+                        <span class="badge" style="margin-left: auto;">Trust: 88</span>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 5px; margin: 10px 0; color: #666; font-size: 14px;">
+                        <span>⏱️</span>
+                        <span>Up to 7 days</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="badge">guitar</span>
+                        <span class="badge">music</span>
+                    </div>
+                    <button>Request to Borrow</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function filterResources(category) {
+            // Remove active class from all buttons
+            const buttons = document.querySelectorAll('.filter-btn');
+            buttons.forEach(btn => btn.classList.remove('active'));
+            
+            // Add active class to clicked button
+            event.target.classList.add('active');
+            
+            // Show alert (in real app, this would filter the cards)
+            if (category === 'all') {
+                alert('Showing all resources');
+            } else {
+                alert('Filtering by: ' + category);
+            }
+        }
+    </script>
+</body>
+</html>
